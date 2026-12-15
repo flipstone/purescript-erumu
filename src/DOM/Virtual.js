@@ -37,6 +37,14 @@ const NAMESPACED_ATTRS = [ "circle"
                          , "x"
                          , "x1", "x2", "y1", "y2", "cx", "cy"
                          , "y"
+                         , "style"
+                         // ^ see virtual-dom/docs/vnode.md reference to
+                         // properties.style vs properties.attributes.style
+                         // Erumu does not permit applying style as an object,
+                         // only as a string. Even if applying style and dom diff
+                         // as a top level property of a string type works ok
+                         // without this exception, removal assumes an object,
+                         // and fails to iterate it bluntly when it is a string.
                          ];
 
 // We allow all attributes that start with these strings instead of explicitly listing them in `NAMESPACED_ATTRS`
