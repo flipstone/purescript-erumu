@@ -2,7 +2,7 @@ services:
   dev:
     # A purescript-tools release tag (debian-purescript-<purs>-build-<date>.<run>)
     # pinned by digest; Dependabot bumps tag and digest together.
-    image: ghcr.io/flipstone/purescript-tools:debian-purescript-0.15.16-build-2026.10.22.59@sha256:f06a3ace0d900ff7a4ef20686199781e9770727138d74078716d70af641ad207
+    image: ghcr.io/flipstone/purescript-tools:debian-purescript-0.15.16-build-2026.12.16.62@sha256:c9e7a697d2510862b6b97768051926ed1d4eabfba999a1c73ecfff95877db99d
     environment:
       IN_CONTAINER: 'true'
     stdin_open: true
